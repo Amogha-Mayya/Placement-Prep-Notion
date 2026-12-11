@@ -1,3 +1,5 @@
+👉 <a href="https://amogha-mayya.github.io/Placement-Prep-Notion/" target="_blank">Access all the Notion pages</a>
+
 ### My Placement Preparation Notes 🚀
 ---
 A collection of notes covering DSA, problem-solving, system design, operating systems, DBMS, and AI/ML concepts.
