@@ -1,0 +1,145 @@
+/* Fonts follow Rust's documentation: Fira Sans (headings), Source Serif 4 (body), Source Code Pro (code). */
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1f1a17;
+  --muted: #6b625b;
+  --border: #e7e0d6;
+  --accent: #b7410e; /* rust */
+  --accent-soft: #f6e6dc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161311;
+    --surface: #1f1b18;
+    --text: #efe9e3;
+    --muted: #a59a90;
+    --border: #2f2925;
+    --accent: #e0703a;
+    --accent-soft: #3a2519;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px 48px;
+}
+
+.hero { margin-bottom: 48px; }
+
+.kicker {
+  font-family: "Source Code Pro", ui-monospace, monospace;
+  font-size: 14px;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+h1, h2 {
+  font-family: "Fira Sans", system-ui, sans-serif;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.lead {
+  max-width: 620px;
+  color: var(--muted);
+  margin: 16px 0 0;
+  font-size: 1.1rem;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 22px 22px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px rgba(183, 65, 14, 0.12);
+  outline: none;
+}
+
+.tag {
+  align-self: flex-start;
+  font-family: "Source Code Pro", ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.card p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.97rem;
+  flex-grow: 1;
+}
+
+.go {
+  font-family: "Fira Sans", system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.foot {
+  margin-top: 64px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-family: "Source Code Pro", ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.foot p { margin: 0; }
+
+@media (max-width: 520px) {
+  .wrap { padding-top: 48px; }
+}
