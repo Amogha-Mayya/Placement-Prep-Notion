@@ -1,13 +1,13 @@
 /* Dark theme. Fonts follow Rust's documentation:
    Fira Sans (headings), Source Serif 4 (body), Source Code Pro (code). */
 :root {
-  --bg: #0a0a0c;
-  --surface: rgba(255, 255, 255, 0.035);
-  --surface-hover: rgba(255, 255, 255, 0.06);
+  --bg: #030304;
+  --surface: rgba(255, 255, 255, 0.02);
+  --surface-hover: rgba(255, 255, 255, 0.04);
   --text: #ece8e4;
-  --muted: #9b948e;
-  --dim: #5f5954;
-  --border: rgba(255, 255, 255, 0.08);
+  --muted: #8c8580;
+  --dim: #57514c;
+  --border: rgba(255, 255, 255, 0.06);
   --accent: #f0743a;   /* rust */
   --accent-2: #f5b66b; /* amber */
   --accent-3: #c084fc; /* violet */
@@ -32,7 +32,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-::selection { background: var(--accent); color: #0a0a0c; }
+::selection { background: var(--accent); color: #030304; }
 
 /* Background: soft glows over a faint dot grid */
 .bg {
@@ -41,9 +41,9 @@ body {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(600px 400px at 12% -5%, rgba(240, 116, 58, 0.22), transparent 70%),
-    radial-gradient(520px 380px at 95% 10%, rgba(192, 132, 252, 0.14), transparent 70%),
-    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    radial-gradient(600px 400px at 12% -5%, rgba(240, 116, 58, 0.11), transparent 70%),
+    radial-gradient(520px 380px at 95% 10%, rgba(192, 132, 252, 0.07), transparent 70%),
+    radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
   background-size: auto, auto, 22px 22px;
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
           mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
@@ -181,7 +181,7 @@ h1 {
   transform: translateY(-4px);
   background: var(--surface-hover);
   border-color: transparent;
-  box-shadow: 0 18px 40px -18px rgba(240, 116, 58, 0.45);
+  box-shadow: 0 18px 40px -18px rgba(240, 116, 58, 0.3);
   outline: none;
 }
 
@@ -250,7 +250,22 @@ h1 {
   color: var(--dim);
 }
 
+.foot { text-align: center; }
+
 .foot p { margin: 0; }
+
+.heart {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--accent);
+  animation: beat 1.6s ease-in-out infinite;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.25); }
+  30% { transform: scale(1); }
+}
 
 @media (max-width: 520px) {
   .wrap { padding-top: 56px; }
@@ -258,6 +273,6 @@ h1 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cursor { animation: none; }
+  .cursor, .heart { animation: none; }
   .card, .card::before, .arrow { transition: none; }
 }
