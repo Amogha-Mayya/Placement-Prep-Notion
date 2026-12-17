@@ -1,4 +1,6 @@
-👉 <a href="https://amogha-mayya.github.io/Placement-Prep-Notion/" target="_blank">Access all the Notion pages</a>
+🌐 **Access all the Notion pages on this site:** <a href="https://amogha-mayya.github.io/Placement-Prep-Notion/" target="_blank">amogha-mayya.github.io/Placement-Prep-Notion</a>
+
+<img src="assets/site-screenshot.png" alt="Placement Prep Notes site" width="800">
 
 ### My Placement Preparation Notes 🚀
 ---
